@@ -14,7 +14,7 @@
       --bg: #0a0b0e;
       --border: rgba(255, 255, 255, 0.08);
       --ink: #f4f5f7;
-      --muted: #7c828f;
+      --muted: #848b99;
       --accent: #f97316;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -34,10 +34,6 @@
       width: 100%;
       padding: 20px 28px;
       border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
     }
     .brand {
       display: flex;
@@ -59,44 +55,29 @@
       text-transform: uppercase;
       color: var(--muted);
     }
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--muted);
-    }
-    .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent);
-    }
     main {
       flex: 1;
+    }
+    footer {
+      width: 100%;
+      padding: 18px 28px;
+      border-top: 1px solid var(--border);
       display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 32px 24px;
-      text-align: center;
-    }
-    .note {
-      font-size: 14px;
-      font-weight: 500;
+      flex-wrap: wrap;
+      gap: 10px 28px;
+      font-size: 13px;
       color: var(--muted);
-      line-height: 1.6;
-      max-width: 360px;
     }
-    .note strong {
-      display: block;
-      font-size: 16px;
-      font-weight: 700;
+    footer a {
       color: var(--ink);
-      margin-bottom: 6px;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--accent);
     }
     @media (max-width: 520px) {
       header { padding: 16px 18px; }
+      footer { padding: 16px 18px; flex-direction: column; gap: 6px; }
       .logo { font-size: 21px; }
       .sub { font-size: 10px; }
     }
@@ -108,14 +89,14 @@
       <div class="logo">DTLPRO</div>
       <div class="sub">Detailing Studio · Москва</div>
     </div>
-    <div class="status"><span class="dot"></span>В разработке</div>
   </header>
 
-  <main>
-    <div class="note">
-      <strong>Рабочая ссылка проекта DTLPRO</strong>
-      Сайт будет обновляться здесь по мере разработки.
-    </div>
-  </main>
+  <main></main>
+
+  <footer>
+    <span>Москва, ул. Краснобогатырская, д. 2, стр. 16</span>
+    <a href="tel:+79045670422">+7 (904) 567-04-22</a>
+    <a href="mailto:prodetailingstd@gmail.com">prodetailingstd@gmail.com</a>
+  </footer>
 </body>
 </html>
